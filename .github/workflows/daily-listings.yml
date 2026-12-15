@@ -1,0 +1,53 @@
+name: Daily listings update
+
+on:
+  schedule:
+    - cron: '0 14 * * *'   # 14:00 UTC = 6 AM Pacific (7 AM during daylight time)
+  workflow_dispatch:        # run it by hand from the Actions tab
+
+permissions:
+  contents: write           # commit the updated listings back to the repo
+  id-token: write           # required by claude-code-action
+
+concurrency:
+  group: daily-listings
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests
+        run: python -m unittest discover -s listings/tests -t listings/tests
+
+      - name: Find listings (Claude reads the listing sites)
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: Follow the instructions in listings/prompts/discover.md exactly.
+          claude_args: --max-turns 150 --allowedTools "WebFetch,WebSearch,Read,Write"
+
+      - name: Merge new listings and rebuild the map
+        run: |
+          python listings/scripts/merge.py
+          python listings/scripts/build_site.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add listings/data/listings.json listings/data/weekly.json listings/data/rejected.json listings/site/index.html
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "Daily listings update $(date -u +%F)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
