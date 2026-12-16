@@ -1,0 +1,42 @@
+name: Locate listings
+
+# Geocodes any listing without coordinates (US Census geocoder), assigns official Seattle neighborhoods and
+# rebuilds the map. Runs when listings.json changes on a branch, or by hand from the Actions tab.
+on:
+  push:
+    branches-ignore: [main]
+    paths: ['listings/data/listings.json', 'listings/scripts/locate.py', 'listings/data/seattle_boundaries.geojson']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: locate-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Geocode and assign neighborhoods
+        run: |
+          python listings/scripts/locate.py
+          python listings/scripts/build_site.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add listings/data/listings.json listings/site/index.html
+          if git diff --cached --quiet; then
+            echo "Nothing to update."
+          else
+            git commit -m "Geocode listings and assign neighborhoods"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
