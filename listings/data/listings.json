@@ -18,7 +18,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.675228,
+  "lon": -122.384961,
+  "geo_match": "2211 NW 64TH ST, SEATTLE, WA, 98107",
+  "geo": "census",
+  "neighborhood": "Adams",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -39,7 +46,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.69298,
+  "lon": -122.365923,
+  "geo_match": "8818 8TH AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "neighborhood": "Greenwood",
+  "district": "Greenwood",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -60,7 +74,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.691127,
+  "lon": -122.377972,
+  "geo_match": "8555 16TH AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "neighborhood": "Crown Hill",
+  "district": "Crown Hill",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -81,7 +102,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.697931,
+  "lon": -122.391356,
+  "geo_match": "2650 NW 95TH ST, SEATTLE, WA, 98117",
+  "geo": "census",
+  "neighborhood": "North Beach - Blue Ridge",
+  "district": "North Beach - Blue Ridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -102,7 +130,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.679737,
+  "lon": -122.367188,
+  "geo_match": "7022 DIBBLE AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "neighborhood": "Whittier Heights",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -123,7 +158,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.686839,
+  "lon": -122.372865,
+  "geo_match": "1303 NW 80TH ST, SEATTLE, WA, 98117",
+  "geo": "census",
+  "neighborhood": "Whittier Heights",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -144,7 +186,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.676523,
+  "lon": -122.377747,
+  "geo_match": "6558 16TH AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "neighborhood": "Loyal Heights",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -165,7 +214,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.52977,
+  "lon": -122.324687,
+  "geo_match": "731 S SOUTHERN ST, SEATTLE, WA, 98108",
+  "geo": "census",
+  "neighborhood": "South Park",
+  "district": "South Park",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -186,7 +242,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.522287,
+  "lon": -122.319409,
+  "geo_match": "1010 S DIRECTOR ST, SEATTLE, WA, 98108",
+  "geo": "census",
+  "neighborhood": "South Park",
+  "district": "South Park",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -207,7 +270,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.525548,
+  "lon": -122.319872,
+  "geo_match": "1025 S DONOVAN ST, SEATTLE, WA, 98108",
+  "geo": "census",
+  "neighborhood": "South Park",
+  "district": "South Park",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -228,7 +298,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.546496,
+  "lon": -122.318197,
+  "geo_match": "6271 ELLIS AVE S, SEATTLE, WA, 98108",
+  "geo": "census",
+  "neighborhood": "Georgetown",
+  "district": "Georgetown",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -249,7 +326,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.555256,
+  "lon": -122.294109,
+  "geo_match": "5210 30TH AVE S, SEATTLE, WA, 98108",
+  "geo": "census",
+  "neighborhood": "Mid-Beacon Hill",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -270,7 +354,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.728819,
+  "lon": -122.342422,
+  "geo_match": "13717 STONE AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Haller Lake",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -291,7 +382,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.728808,
+  "lon": -122.342422,
+  "geo_match": "13715 STONE AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Haller Lake",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -312,7 +410,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.716389,
+  "lon": -122.341061,
+  "geo_match": "1331 N 121ST ST, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Haller Lake",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -333,7 +438,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.712797,
+  "lon": -122.349079,
+  "geo_match": "11549 N PARK AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Bitter Lake",
+  "district": "Bitter Lake",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -354,7 +466,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.728178,
+  "lon": -122.357861,
+  "geo_match": "125 N 136TH ST, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Broadview",
+  "district": "Broadview",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -375,7 +494,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.724306,
+  "lon": -122.339676,
+  "geo_match": "13111 ASHWORTH AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Haller Lake",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -396,7 +522,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.723494,
+  "lon": -122.331636,
+  "geo_match": "13045 CORLISS AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Haller Lake",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -417,7 +550,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.710725,
+  "lon": -122.352924,
+  "geo_match": "11227 DAYTON AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Bitter Lake",
+  "district": "Bitter Lake",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -438,7 +578,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.721721,
+  "lon": -122.356799,
+  "geo_match": "12742 PALATINE AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "neighborhood": "Broadview",
+  "district": "Broadview",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -459,7 +606,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.507349,
+  "lon": -122.303094,
+  "geo_match": "10655 22ND PL S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -480,7 +634,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.508906,
+  "lon": -122.331022,
+  "geo_match": "10454 2ND AVE S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -501,7 +662,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.50375,
+  "lon": -122.315363,
+  "geo_match": "11043 14TH AVE S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -522,7 +690,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.512858,
+  "lon": -122.312439,
+  "geo_match": "10106 16TH AVE S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -543,7 +718,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.513048,
+  "lon": -122.310513,
+  "geo_match": "10082 DES MOINES MEMORIAL DR, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -564,7 +746,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.513756,
+  "lon": -122.315031,
+  "geo_match": "1405 S 100TH ST, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -585,7 +774,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.502549,
+  "lon": -122.332424,
+  "geo_match": "11261 OCCIDENTAL AVE S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -606,7 +802,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.513338,
+  "lon": -122.33407,
+  "geo_match": "10036 1ST AVE S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -627,7 +830,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.60505,
+  "lon": -122.303653,
+  "geo_match": "2208 E TERRACE ST, SEATTLE, WA, 98122",
+  "geo": "census",
+  "neighborhood": "Minor",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -648,7 +858,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.603449,
+  "lon": -122.303424,
+  "geo_match": "2221 E SPRUCE ST, SEATTLE, WA, 98122",
+  "geo": "census",
+  "neighborhood": "Minor",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -669,7 +886,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.602941,
+  "lon": -122.306437,
+  "geo_match": "165 20TH AVE, SEATTLE, WA, 98122",
+  "geo": "census",
+  "neighborhood": "Minor",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -690,7 +914,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.588201,
+  "lon": -122.298139,
+  "geo_match": "1705 MARTIN LUTHER KING JR WAY S, SEATTLE, WA, 98144",
+  "geo": "census",
+  "neighborhood": "Atlantic",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -711,7 +942,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.553216,
+  "lon": -122.286094,
+  "geo_match": "5425 RENTON AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Columbia City",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -732,7 +970,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.525714,
+  "lon": -122.275931,
+  "geo_match": "8641 45TH AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Dunlap",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -753,7 +998,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.526828,
+  "lon": -122.289281,
+  "geo_match": "8442 34TH AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "South Beacon Hill",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -774,7 +1026,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.531891,
+  "lon": -122.27832,
+  "geo_match": "7850 RENTON AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Brighton",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -795,7 +1054,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.514938,
+  "lon": -122.261955,
+  "geo_match": "9712 57TH AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Rainier Beach",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -816,7 +1082,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.526549,
+  "lon": -122.283756,
+  "geo_match": "8507 39TH AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "South Beacon Hill",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -837,7 +1110,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.549765,
+  "lon": -122.27385,
+  "geo_match": "4716 S JUNEAU ST, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Columbia City",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -858,7 +1138,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.547361,
+  "lon": -122.280181,
+  "geo_match": "4245 S SPENCER ST, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Columbia City",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -879,7 +1166,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.550479,
+  "lon": -122.276912,
+  "geo_match": "4516 S MEAD ST, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Columbia City",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -900,7 +1194,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.557812,
+  "lon": -122.279387,
+  "geo_match": "4930 43RD AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Columbia City",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -921,7 +1222,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.557812,
+  "lon": -122.279387,
+  "geo_match": "4930 43RD AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Columbia City",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -942,7 +1250,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.525534,
+  "lon": -122.277975,
+  "geo_match": "8630 44TH AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "neighborhood": "Dunlap",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -963,7 +1278,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.553559,
+  "lon": -122.365637,
+  "geo_match": "5409 26TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "High Point",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -984,7 +1306,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.531738,
+  "lon": -122.346865,
+  "geo_match": "7909 9TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Highland Park",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1005,7 +1334,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.520964,
+  "lon": -122.365961,
+  "geo_match": "9201 26TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "South Delridge",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1026,7 +1362,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.519086,
+  "lon": -122.346864,
+  "geo_match": "907 SW CAMBRIDGE ST, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Highland Park",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1047,7 +1390,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.535381,
+  "lon": -122.351754,
+  "geo_match": "7511 13TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Riverview",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1068,7 +1418,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.527772,
+  "lon": -122.34302,
+  "geo_match": "8421 6TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Highland Park",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1089,7 +1446,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.541915,
+  "lon": -122.35948,
+  "geo_match": "6726 21ST AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Riverview",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1110,7 +1474,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.534895,
+  "lon": -122.357408,
+  "geo_match": "7511 DUMAR WAY SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Riverview",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1131,7 +1502,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.516847,
+  "lon": -122.347027,
+  "geo_match": "905 SW 96TH PL, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1152,7 +1530,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.52452,
+  "lon": -122.357865,
+  "geo_match": "8815 18TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "South Delridge",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1173,7 +1558,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.531288,
+  "lon": -122.353849,
+  "geo_match": "7942 15TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "neighborhood": "Highland Park",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1194,7 +1586,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.522197,
+  "lon": -122.390321,
+  "geo_match": "4512 SW DIRECTOR PL, SEATTLE, WA, 98136",
+  "geo": "census",
+  "neighborhood": "Fauntleroy",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1215,7 +1614,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.690656,
+  "lon": -122.343367,
+  "geo_match": "8508 NESBIT AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "neighborhood": "North College Park",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1236,7 +1642,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.699938,
+  "lon": -122.337741,
+  "geo_match": "9751 DENSMORE AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "neighborhood": "North College Park",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1257,7 +1670,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.651114,
+  "lon": -122.346073,
+  "geo_match": "3633 WHITMAN AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "neighborhood": "Fremont",
+  "district": "Fremont",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1278,7 +1698,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.654921,
+  "lon": -122.356703,
+  "geo_match": "126 N BOWDOIN PL, SEATTLE, WA, 98103",
+  "geo": "census",
+  "neighborhood": "Fremont",
+  "district": "Fremont",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1299,7 +1726,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.652721,
+  "lon": -122.355633,
+  "geo_match": "3635 GREENWOOD AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "neighborhood": "Fremont",
+  "district": "Fremont",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1320,7 +1754,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.683513,
+  "lon": -122.346521,
+  "geo_match": "7520 LINDEN AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "neighborhood": "Greenwood",
+  "district": "Greenwood",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1341,7 +1782,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.730287,
+  "lon": -122.293765,
+  "geo_match": "14020 32ND AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Olympic Hills",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1362,7 +1810,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.708676,
+  "lon": -122.276561,
+  "geo_match": "10751 LAKESIDE AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Matthews Beach",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1383,7 +1838,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.715646,
+  "lon": -122.289364,
+  "geo_match": "12013 36TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Cedar Park",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1404,7 +1866,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.701245,
+  "lon": -122.320146,
+  "geo_match": "815 NE 100TH ST, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Maple Leaf",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1425,7 +1894,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.726643,
+  "lon": -122.296493,
+  "geo_match": "13513 30TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Olympic Hills",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1446,7 +1922,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.726643,
+  "lon": -122.296493,
+  "geo_match": "13513 30TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Olympic Hills",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1467,7 +1950,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.703484,
+  "lon": -122.317673,
+  "geo_match": "10340 ROOSEVELT WAY NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Maple Leaf",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1488,7 +1978,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.708777,
+  "lon": -122.313703,
+  "geo_match": "11026 14TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Pinehurst",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1509,7 +2006,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.710397,
+  "lon": -122.310773,
+  "geo_match": "1518 NE 113TH ST, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Victory Heights",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1530,7 +2034,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.710198,
+  "lon": -122.287075,
+  "geo_match": "3868 NE 113TH ST, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Matthews Beach",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1551,7 +2062,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.707146,
+  "lon": -122.280696,
+  "geo_match": "10756 BARTLETT AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Matthews Beach",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1572,7 +2090,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.728708,
+  "lon": -122.304691,
+  "geo_match": "13739 23RD AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "neighborhood": "Olympic Hills",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1593,7 +2118,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.641761,
+  "lon": -122.39556,
+  "geo_match": "2528 30TH AVE W, SEATTLE, WA, 98199",
+  "geo": "census",
+  "neighborhood": "Southeast Magnolia",
+  "district": "Magnolia",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1614,7 +2146,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.592082,
+  "lon": -122.297458,
+  "geo_match": "2706 S JUDKINS ST, SEATTLE, WA, 98144",
+  "geo": "census",
+  "neighborhood": "Leschi",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1635,7 +2174,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.596332,
+  "lon": -122.298672,
+  "geo_match": "732 26TH AVE S, SEATTLE, WA, 98144",
+  "geo": "census",
+  "neighborhood": "Atlantic",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1656,7 +2202,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.576809,
+  "lon": -122.31326,
+  "geo_match": "1503 S STEVENS ST, SEATTLE, WA, 98144",
+  "geo": "census",
+  "neighborhood": "North Beacon Hill",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1677,7 +2230,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.574875,
+  "lon": -122.304429,
+  "geo_match": "3215 22ND AVE S, SEATTLE, WA, 98144",
+  "geo": "census",
+  "neighborhood": "North Beacon Hill",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1698,7 +2258,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.646865,
+  "lon": -122.360981,
+  "geo_match": "3005 3RD AVE W, SEATTLE, WA, 98119",
+  "geo": "census",
+  "neighborhood": "North Queen Anne",
+  "district": "Queen Anne",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1719,7 +2286,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.490673,
+  "lon": -122.237469,
+  "geo_match": "7660 S 126TH ST, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1740,7 +2314,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.489118,
+  "lon": -122.25762,
+  "geo_match": "12719 61ST PL S, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1761,7 +2342,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.497813,
+  "lon": -122.256188,
+  "geo_match": "6214 S 117TH PL, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1782,7 +2370,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.498298,
+  "lon": -122.246828,
+  "geo_match": "7033 S 116TH PL, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1803,7 +2398,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.51096,
+  "lon": -122.272075,
+  "geo_match": "10004 BEACON AVE S, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Rainier Beach",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1824,7 +2426,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.497934,
+  "lon": -122.230259,
+  "geo_match": "11711 82ND AVE S, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1845,7 +2454,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.502793,
+  "lon": -122.231667,
+  "geo_match": "8022 S 112TH ST, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1866,7 +2482,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.509601,
+  "lon": -122.27038,
+  "geo_match": "5018 S RYAN WAY, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1887,7 +2510,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.481567,
+  "lon": -122.233928,
+  "geo_match": "7841 S 135TH ST, SEATTLE, WA, 98178",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -1908,7 +2538,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.665202,
+  "lon": -122.315321,
+  "geo_match": "5033 12TH AVE NE, SEATTLE, WA, 98105",
+  "geo": "census",
+  "neighborhood": "University District",
+  "district": "University District",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1929,7 +2566,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.670523,
+  "lon": -122.268741,
+  "geo_match": "5814 55TH AVE NE, SEATTLE, WA, 98105",
+  "geo": "census",
+  "neighborhood": "Windermere",
+  "district": "Windermere",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1950,7 +2594,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.669376,
+  "lon": -122.315036,
+  "geo_match": "1209 NE 56TH ST, SEATTLE, WA, 98105",
+  "geo": "census",
+  "neighborhood": "University District",
+  "district": "University District",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1971,7 +2622,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.695928,
+  "lon": -122.314938,
+  "geo_match": "9215 12TH AVE NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Maple Leaf",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -1992,7 +2650,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.697559,
+  "lon": -122.277625,
+  "geo_match": "9510 SAND POINT WAY NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Matthews Beach",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2013,7 +2678,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.690864,
+  "lon": -122.293121,
+  "geo_match": "3223 NE 86TH ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Wedgwood",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2034,7 +2706,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.692195,
+  "lon": -122.309282,
+  "geo_match": "1718 NE 88TH ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Maple Leaf",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2055,7 +2734,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.685499,
+  "lon": -122.314804,
+  "geo_match": "7818 LAKE CITY WAY NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Roosevelt",
+  "district": "Roosevelt",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2076,7 +2762,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.694175,
+  "lon": -122.306919,
+  "geo_match": "9023 20TH AVE NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Maple Leaf",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2097,7 +2790,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.696511,
+  "lon": -122.29316,
+  "geo_match": "3207 NE 94TH ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Wedgwood",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2118,7 +2818,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.685524,
+  "lon": -122.314783,
+  "geo_match": "7822 LAKE CITY WAY NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Roosevelt",
+  "district": "Roosevelt",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2139,7 +2846,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.692389,
+  "lon": -122.302424,
+  "geo_match": "8800 RAVENNA AVE NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "neighborhood": "Wedgwood",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2160,7 +2874,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.544845,
+  "lon": -122.381397,
+  "geo_match": "3812 SW MORGAN ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "Gatewood",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2181,7 +2902,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.556941,
+  "lon": -122.376337,
+  "geo_match": "5051 35TH AVE SW, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "Fairmount Park",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2202,7 +2930,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.57301,
+  "lon": -122.378078,
+  "geo_match": "3410 37TH AVE SW, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "North Admiral",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2223,7 +2958,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.569815,
+  "lon": -122.371494,
+  "geo_match": "3023 SW CHARLESTOWN ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "Fairmount Park",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2244,7 +2986,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.514608,
+  "lon": -122.377233,
+  "geo_match": "3551 SW 99TH ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "Arbor Heights",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2265,7 +3014,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.542891,
+  "lon": -122.371364,
+  "geo_match": "3016 SW HOLLY ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "High Point",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2286,7 +3042,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.521102,
+  "lon": -122.371462,
+  "geo_match": "3004 SW BARTON ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "Roxhill",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2307,7 +3070,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.547488,
+  "lon": -122.369287,
+  "geo_match": "2800 SW GRAHAM ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "neighborhood": "High Point",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "sale",
@@ -2328,7 +3098,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.513155,
+  "lon": -122.358389,
+  "geo_match": "10056 19TH AVE SW, SEATTLE, WA, 98146",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -2349,7 +3126,14 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.504164,
+  "lon": -122.365689,
+  "geo_match": "11044 26TH AVE SW, SEATTLE, WA, 98146",
+  "geo": "census",
+  "neighborhood": "Outside Seattle city limits",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "sale",
@@ -2370,13 +3154,20 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.50735,
+  "lon": -122.376267,
+  "geo_match": "3516 SW 107TH ST, SEATTLE, WA, 98146",
+  "geo": "census",
+  "neighborhood": "Arbor Heights",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "6419 14th Ave NW",
   "zip": "98107",
-  "neighborhood": "Ballard",
+  "neighborhood": "West Woodland",
   "price": 3300,
   "beds": 2,
   "baths": 2,
@@ -2393,13 +3184,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.675836,
+  "lon": -122.37374,
+  "geo_match": "6419 14TH AVE NW, SEATTLE, WA, 98107",
+  "geo": "census",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "6302 26th Ave NW",
   "zip": "98107",
-  "neighborhood": "Ballard",
+  "neighborhood": "Adams",
   "price": 3580,
   "beds": 3,
   "baths": 2,
@@ -2416,7 +3213,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.674639,
+  "lon": -122.390028,
+  "geo_match": "6302 26TH AVE NW, SEATTLE, WA, 98107",
+  "geo": "census",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2439,13 +3242,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.697979,
+  "lon": -122.366122,
+  "geo_match": "9505 8TH AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "district": "Crown Hill",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "6751 15th Ave NW",
   "zip": "98117",
-  "neighborhood": "Ballard",
+  "neighborhood": "Loyal Heights",
   "price": 3995,
   "beds": 3,
   "baths": 2,
@@ -2462,7 +3271,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.678128,
+  "lon": -122.376851,
+  "geo_match": "6751 15TH AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "district": "Ballard",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2485,7 +3300,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.692561,
+  "lon": -122.377805,
+  "geo_match": "8716 16TH AVE NW, SEATTLE, WA, 98117",
+  "geo": "census",
+  "district": "Crown Hill",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2508,13 +3329,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.532332,
+  "lon": -122.292898,
+  "geo_match": "3029 S CHICAGO ST, SEATTLE, WA, 98108",
+  "geo": "census",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "4102 30th Ave S",
   "zip": "98108",
-  "neighborhood": "Beacon Hill",
+  "neighborhood": "Columbia City",
   "price": 3700,
   "beds": 3,
   "baths": 2.5,
@@ -2531,13 +3358,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.566171,
+  "lon": -122.294063,
+  "geo_match": "4102 30TH AVE S, SEATTLE, WA, 98108",
+  "geo": "census",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "4323 15th Ave S",
   "zip": "98108",
-  "neighborhood": "Beacon Hill",
+  "neighborhood": "Mid-Beacon Hill",
   "price": 3750,
   "beds": 4,
   "baths": 3,
@@ -2554,7 +3387,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.564521,
+  "lon": -122.313587,
+  "geo_match": "4323 15TH AVE S, SEATTLE, WA, 98108",
+  "geo": "census",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2577,7 +3416,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.558882,
+  "lon": -122.294746,
+  "geo_match": "2939 S EDMUNDS ST, SEATTLE, WA, 98108",
+  "geo": "census",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2600,7 +3445,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.70525,
+  "lon": -122.345954,
+  "geo_match": "10520 WHITMAN AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "district": "Bitter Lake",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2623,13 +3474,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.705101,
+  "lon": -122.340493,
+  "geo_match": "1406 N NORTHGATE WAY, SEATTLE, WA, 98133",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "11217 Greenwood Ave N #A",
   "zip": "98133",
-  "neighborhood": "Broadview / Greenwood",
+  "neighborhood": "Broadview",
   "price": 3000,
   "beds": 3,
   "baths": 2,
@@ -2646,7 +3503,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.710676,
+  "lon": -122.355582,
+  "geo_match": "11217 GREENWOOD AVE N, SEATTLE, WA, 98133",
+  "geo": "census",
+  "district": "Broadview",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2669,13 +3532,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.701386,
+  "lon": -122.349676,
+  "geo_match": "723 N 100TH ST, SEATTLE, WA, 98133",
+  "geo": "census",
+  "district": "Greenwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "303 S 104th St",
   "zip": "98168",
-  "neighborhood": "Boulevard Park",
+  "neighborhood": "Outside Seattle city limits",
   "price": 2495,
   "beds": 3,
   "baths": 1,
@@ -2692,13 +3561,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.51024,
+  "lon": -122.329781,
+  "geo_match": "303 S 104TH ST, SEATTLE, WA, 98168",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
   "address": "10145 15th Ave S",
   "zip": "98168",
-  "neighborhood": "Riverton",
+  "neighborhood": "Outside Seattle city limits",
   "price": 3200,
   "beds": 3,
   "baths": 1.5,
@@ -2715,7 +3590,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.512401,
+  "lon": -122.313238,
+  "geo_match": "10145 15TH AVE S, SEATTLE, WA, 98168",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
@@ -2738,13 +3619,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.727481,
+  "lon": -122.358165,
+  "geo_match": "13524 1ST AVE NW, SEATTLE, WA, 98177",
+  "geo": "census",
+  "district": "Broadview",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "713 23rd Ave",
   "zip": "98122",
-  "neighborhood": "Squire Park",
+  "neighborhood": "Minor",
   "price": 3250,
   "beds": 3,
   "baths": 2,
@@ -2761,13 +3648,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.608174,
+  "lon": -122.302856,
+  "geo_match": "713 23RD AVE, SEATTLE, WA, 98122",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "209 23rd Ave #B",
   "zip": "98122",
-  "neighborhood": "Central District",
+  "neighborhood": "Minor",
   "price": 3400,
   "beds": 3,
   "baths": 2.5,
@@ -2784,13 +3677,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.60362,
+  "lon": -122.302519,
+  "geo_match": "209 23RD AVE, SEATTLE, WA, 98122",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "919 23rd Ave",
   "zip": "98122",
-  "neighborhood": "Central District",
+  "neighborhood": "Minor",
   "price": 3475,
   "beds": 3,
   "baths": 2,
@@ -2807,13 +3706,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.610602,
+  "lon": -122.302842,
+  "geo_match": "919 23RD AVE, SEATTLE, WA, 98122",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "121 15th Ave Unit B",
   "zip": "98122",
-  "neighborhood": "Capitol Hill / Squire Park",
+  "neighborhood": "Minor",
   "price": 3795,
   "beds": 3,
   "baths": 1.5,
@@ -2830,13 +3735,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.602108,
+  "lon": -122.312962,
+  "geo_match": "121 15TH AVE, SEATTLE, WA, 98122",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "173 21st Ave",
   "zip": "98122",
-  "neighborhood": "Central District",
+  "neighborhood": "Minor",
   "price": 3995,
   "beds": 3,
   "baths": 2.5,
@@ -2853,7 +3764,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.603059,
+  "lon": -122.305128,
+  "geo_match": "173 21ST AVE, SEATTLE, WA, 98122",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2876,7 +3793,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.514321,
+  "lon": -122.256941,
+  "geo_match": "9746 61ST AVE S, SEATTLE, WA, 98118",
+  "geo": "census",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2899,13 +3822,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.5594,
+  "lon": -122.284146,
+  "geo_match": "3817 S ANGELINE ST, SEATTLE, WA, 98118",
+  "geo": "census",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "5152 S Morgan St",
   "zip": "98118",
-  "neighborhood": "Brighton / Columbia City",
+  "neighborhood": "Seward Park",
   "price": 3500,
   "beds": 3,
   "baths": 2,
@@ -2922,13 +3851,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.544333,
+  "lon": -122.268445,
+  "geo_match": "5152 S MORGAN ST, SEATTLE, WA, 98118",
+  "geo": "census",
+  "district": "Seward Park",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "9659 22nd Ave SW",
   "zip": "98106",
-  "neighborhood": "White Center edge",
+  "neighborhood": "Outside Seattle city limits",
   "price": 2800,
   "beds": 2,
   "baths": 1.5,
@@ -2945,7 +3880,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.516804,
+  "lon": -122.361977,
+  "geo_match": "9659 22ND AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
@@ -2968,7 +3909,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.524359,
+  "lon": -122.359043,
+  "geo_match": "8832 20TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -2991,13 +3938,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.533433,
+  "lon": -122.346904,
+  "geo_match": "7708 HIGHLAND PARK WAY SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "2414 SW Holden St #A",
   "zip": "98106",
-  "neighborhood": "Highland Park",
+  "neighborhood": "High Point",
   "price": 3300,
   "beds": 3,
   "baths": 2,
@@ -3014,7 +3967,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.533756,
+  "lon": -122.364724,
+  "geo_match": "2414 SW HOLDEN ST, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3037,7 +3996,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.531237,
+  "lon": -122.360363,
+  "geo_match": "7902 DELRIDGE WAY SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3060,7 +4025,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.529748,
+  "lon": -122.34303,
+  "geo_match": "8145 6TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3083,13 +4054,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.52083,
+  "lon": -122.359082,
+  "geo_match": "9216 20TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "5042 Puget Blvd SW",
   "zip": "98106",
-  "neighborhood": "Delridge",
+  "neighborhood": "North Delridge",
   "price": 3850,
   "beds": 3,
   "baths": 1.5,
@@ -3106,7 +4083,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.556764,
+  "lon": -122.361661,
+  "geo_match": "5042 PUGET BLVD SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3129,7 +4112,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.526227,
+  "lon": -122.35176,
+  "geo_match": "8626 13TH AVE SW, SEATTLE, WA, 98106",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3152,7 +4141,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.694338,
+  "lon": -122.341958,
+  "geo_match": "9019 STONE AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3175,13 +4170,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.700594,
+  "lon": -122.349563,
+  "geo_match": "730 N 98TH ST, SEATTLE, WA, 98103",
+  "geo": "census",
+  "district": "Greenwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "8520 Nesbit Ave N",
   "zip": "98103",
-  "neighborhood": "Licton Springs",
+  "neighborhood": "North College Park",
   "price": 3150,
   "beds": 3,
   "baths": 2.5,
@@ -3198,13 +4199,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.690725,
+  "lon": -122.343368,
+  "geo_match": "8520 NESBIT AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "8543 Stone Ave N",
   "zip": "98103",
-  "neighborhood": "Green Lake N",
+  "neighborhood": "North College Park",
   "price": 3295,
   "beds": 3,
   "baths": 2.5,
@@ -3221,7 +4228,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.690833,
+  "lon": -122.341385,
+  "geo_match": "8543 STONE AVE N, SEATTLE, WA, 98103",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3244,13 +4257,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.697878,
+  "lon": -122.349352,
+  "geo_match": "744 N 95TH ST, SEATTLE, WA, 98103",
+  "geo": "census",
+  "district": "Greenwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "14025 35th Ave NE",
   "zip": "98125",
-  "neighborhood": "Lake City",
+  "neighborhood": "Cedar Park",
   "price": 2495,
   "beds": 3,
   "baths": 3.5,
@@ -3267,13 +4286,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.730297,
+  "lon": -122.291093,
+  "geo_match": "14025 35TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "1213 NE 135th St",
   "zip": "98125",
-  "neighborhood": "Lake City",
+  "neighborhood": "Pinehurst",
   "price": 2745,
   "beds": 2,
   "baths": 1.5,
@@ -3290,7 +4315,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.726584,
+  "lon": -122.315264,
+  "geo_match": "1213 NE 135TH ST, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3313,13 +4344,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.710884,
+  "lon": -122.320531,
+  "geo_match": "11318 8TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "13206 35th Ave NE",
   "zip": "98125",
-  "neighborhood": "Lake City",
+  "neighborhood": "Cedar Park",
   "price": 3100,
   "beds": 2,
   "baths": 2,
@@ -3336,13 +4373,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.724858,
+  "lon": -122.290791,
+  "geo_match": "13206 35TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "14357 36th Ave NE",
   "zip": "98125",
-  "neighborhood": "Lake City",
+  "neighborhood": "Cedar Park",
   "price": 3145,
   "beds": 3,
   "baths": 2,
@@ -3359,13 +4402,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.732464,
+  "lon": -122.289805,
+  "geo_match": "14357 36TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "13056 1st Ave NE",
   "zip": "98125",
-  "neighborhood": "Pinehurst / Haller Lake",
+  "neighborhood": "Haller Lake",
   "price": 3195,
   "beds": 3,
   "baths": 1.5,
@@ -3382,7 +4431,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.723541,
+  "lon": -122.32883,
+  "geo_match": "13056 1ST AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3405,7 +4460,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.709845,
+  "lon": -122.317754,
+  "geo_match": "1002 NE 112TH ST, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3428,7 +4489,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.711038,
+  "lon": -122.320704,
+  "geo_match": "11341 8TH AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3451,7 +4518,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.709871,
+  "lon": -122.317759,
+  "geo_match": "11210 PINEHURST WAY NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3474,7 +4547,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.701332,
+  "lon": -122.295239,
+  "geo_match": "10014 31ST AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3497,13 +4576,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.717977,
+  "lon": -122.283317,
+  "geo_match": "12321 42ND AVE NE, SEATTLE, WA, 98125",
+  "geo": "census",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3052 22nd Ave W Unit A",
   "zip": "98199",
-  "neighborhood": "SE Magnolia",
+  "neighborhood": "Southeast Magnolia",
   "price": 2900,
   "beds": 3,
   "baths": 2,
@@ -3520,13 +4605,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.647099,
+  "lon": -122.384574,
+  "geo_match": "3052 22ND AVE W, SEATTLE, WA, 98199",
+  "geo": "census",
+  "district": "Magnolia",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3603 37th Ave W",
   "zip": "98199",
-  "neighborhood": "Magnolia (Briarcliff)",
+  "neighborhood": "Briarcliff",
   "price": 3650,
   "beds": 2,
   "baths": 2,
@@ -3543,13 +4634,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.652346,
+  "lon": -122.404757,
+  "geo_match": "3603 37TH AVE W, SEATTLE, WA, 98199",
+  "geo": "census",
+  "district": "Magnolia",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3417 31st Ave W",
   "zip": "98199",
-  "neighborhood": "Magnolia",
+  "neighborhood": "Lawton Park",
   "price": 3750,
   "beds": 3,
   "baths": 1.75,
@@ -3566,13 +4663,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.650631,
+  "lon": -122.396995,
+  "geo_match": "3417 31ST AVE W, SEATTLE, WA, 98199",
+  "geo": "census",
+  "district": "Magnolia",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3029 31st Ave W",
   "zip": "98199",
-  "neighborhood": "Magnolia",
+  "neighborhood": "Lawton Park",
   "price": 3995,
   "beds": 4,
   "baths": 2.5,
@@ -3589,13 +4692,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.647135,
+  "lon": -122.396971,
+  "geo_match": "3029 31ST AVE W, SEATTLE, WA, 98199",
+  "geo": "census",
+  "district": "Magnolia",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "24th Ave S (exact address not given)",
   "zip": "98144",
-  "neighborhood": "Judkins Park",
+  "neighborhood": "Atlantic",
   "price": 2295,
   "beds": 3,
   "baths": 1.5,
@@ -3612,13 +4721,18 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.585,
+  "lon": -122.3,
+  "geo": "zip",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "1615 S King St",
   "zip": "98144",
-  "neighborhood": "Central District",
+  "neighborhood": "Atlantic",
   "price": 2495,
   "beds": 3,
   "baths": 1,
@@ -3635,13 +4749,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.598268,
+  "lon": -122.311325,
+  "geo_match": "1615 S KING ST, SEATTLE, WA, 98144",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3322 Wetmore Ave S",
   "zip": "98144",
-  "neighborhood": "Mt Baker",
+  "neighborhood": "Mount Baker",
   "price": 3225,
   "beds": 3,
   "baths": 2.5,
@@ -3658,7 +4778,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.573758,
+  "lon": -122.293065,
+  "geo_match": "3322 WETMORE AVE S, SEATTLE, WA, 98144",
+  "geo": "census",
+  "district": "Rainier Valley",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3681,7 +4807,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.589165,
+  "lon": -122.315901,
+  "geo_match": "1524 13TH AVE S, SEATTLE, WA, 98144",
+  "geo": "census",
+  "district": "Beacon Hill",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3704,13 +4836,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.594472,
+  "lon": -122.308744,
+  "geo_match": "1811 S CHARLES ST, SEATTLE, WA, 98144",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "313 27th Ave S",
   "zip": "98144",
-  "neighborhood": "Central District / Judkins Park",
+  "neighborhood": "Atlantic",
   "price": 3495,
   "beds": 3,
   "baths": 2.5,
@@ -3727,13 +4865,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.600234,
+  "lon": -122.297754,
+  "geo_match": "313 27TH AVE S, SEATTLE, WA, 98144",
+  "geo": "census",
+  "district": "Central Area",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "2109 Aurora Ave N",
   "zip": "98109",
-  "neighborhood": "Queen Anne",
+  "neighborhood": "East Queen Anne",
   "price": 3650,
   "beds": 4,
   "baths": 2,
@@ -3750,7 +4894,13 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.637502,
+  "lon": -122.344632,
+  "geo_match": "2109 AURORA AVE N, SEATTLE, WA, 98109",
+  "geo": "census",
+  "district": "Queen Anne",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3773,13 +4923,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.625705,
+  "lon": -122.351395,
+  "geo_match": "728 3RD AVE N, SEATTLE, WA, 98109",
+  "geo": "census",
+  "district": "Queen Anne",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "7908 Lake Ridge Dr S Unit B",
   "zip": "98178",
-  "neighborhood": "Rainier Beach",
+  "neighborhood": "Outside Seattle city limits",
   "price": 2995,
   "beds": 2,
   "baths": 1,
@@ -3796,13 +4952,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.503684,
+  "lon": -122.233883,
+  "geo_match": "7908 S LAKE RIDGE DR, SEATTLE, WA, 98178",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
   "address": "12672 60th Ave S Unit 07",
   "zip": "98178",
-  "neighborhood": "West Hill (Skyway)",
+  "neighborhood": "Outside Seattle city limits",
   "price": 3099,
   "beds": 3,
   "baths": 2,
@@ -3819,7 +4981,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.489354,
+  "lon": -122.259153,
+  "geo_match": "12672 60TH AVE S, SEATTLE, WA, 98178",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
@@ -3842,13 +5010,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.683205,
+  "lon": -122.292729,
+  "geo_match": "7513 33RD AVE NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "8612 Ravenna Ave NE Unit A",
   "zip": "98115",
-  "neighborhood": "Maple Leaf",
+  "neighborhood": "Wedgwood",
   "price": 3200,
   "beds": 2,
   "baths": 2,
@@ -3865,13 +5039,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.691294,
+  "lon": -122.301991,
+  "geo_match": "8612 RAVENNA AVE NE, SEATTLE, WA, 98115",
+  "geo": "census",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3315 NE 75th St",
   "zip": "98115",
-  "neighborhood": "Wedgwood / Ravenna",
+  "neighborhood": "Ravenna",
   "price": 3200,
   "beds": 3,
   "baths": 2,
@@ -3888,7 +5068,13 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.682989,
+  "lon": -122.292425,
+  "geo_match": "3315 NE 75TH ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "district": "Ravenna",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3911,13 +5097,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.690163,
+  "lon": -122.294103,
+  "geo_match": "3123 NE 85TH ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3002 NE 97th St",
   "zip": "98115",
-  "neighborhood": "Maple Leaf / Meadowbrook",
+  "neighborhood": "Meadowbrook",
   "price": 3595,
   "beds": 4,
   "baths": 2.5,
@@ -3934,13 +5126,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.699371,
+  "lon": -122.29503,
+  "geo_match": "3002 NE 97TH ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "district": "Lake City",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "Ravenna (address on request)",
   "zip": "98115",
-  "neighborhood": "Ravenna",
+  "neighborhood": "Wedgwood",
   "price": 3700,
   "beds": 4,
   "baths": 2,
@@ -3957,7 +5155,12 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.684,
+  "lon": -122.293,
+  "geo": "zip",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "rent",
@@ -3980,13 +5183,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.695888,
+  "lon": -122.317375,
+  "geo_match": "1010 NE 92ND ST, SEATTLE, WA, 98115",
+  "geo": "census",
+  "district": "Northgate",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "8544 21st Pl NE",
   "zip": "98115",
-  "neighborhood": "Maple Leaf",
+  "neighborhood": "Wedgwood",
   "price": 3895,
   "beds": 4,
   "baths": 3.5,
@@ -4003,13 +5212,18 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.684,
+  "lon": -122.293,
+  "geo": "zip",
+  "district": "Wedgwood",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "4437 41st Ave SW",
   "zip": "98116",
-  "neighborhood": "West Seattle Junction",
+  "neighborhood": "Genesee",
   "price": 3850,
   "beds": 3,
   "baths": 2.5,
@@ -4026,13 +5240,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.564001,
+  "lon": -122.384221,
+  "geo_match": "4437 41ST AVE SW, SEATTLE, WA, 98116",
+  "geo": "census",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "9423 35th Ave SW #B",
   "zip": "98126",
-  "neighborhood": "Arbor Heights / Westwood",
+  "neighborhood": "Roxhill",
   "price": 2350,
   "beds": 3,
   "baths": 2.5,
@@ -4049,13 +5269,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.519029,
+  "lon": -122.376889,
+  "geo_match": "9423 35TH AVE SW, SEATTLE, WA, 98126",
+  "geo": "census",
+  "district": "Delridge",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "3005 SW City View St",
   "zip": "98126",
-  "neighborhood": "West Seattle (Fairmount)",
+  "neighborhood": "North Admiral",
   "price": 3650,
   "beds": 3,
   "baths": 2,
@@ -4072,13 +5298,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.573652,
+  "lon": -122.371587,
+  "geo_match": "3005 SW CITY VIEW ST, SEATTLE, WA, 98126",
+  "geo": "census",
+  "district": "West Seattle",
+  "in_city": true
  },
  {
   "kind": "rent",
   "address": "2217 SW 114th St",
   "zip": "98146",
-  "neighborhood": "White Center",
+  "neighborhood": "Outside Seattle city limits",
   "price": 3400,
   "beds": 3,
   "baths": 2,
@@ -4095,13 +5327,19 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.500916,
+  "lon": -122.362349,
+  "geo_match": "2217 SW 114TH ST, SEATTLE, WA, 98146",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
   "address": "10223 17th Ave SW",
   "zip": "98146",
-  "neighborhood": "White Center",
+  "neighborhood": "Outside Seattle city limits",
   "price": 3800,
   "beds": 4,
   "baths": 2,
@@ -4118,13 +5356,19 @@
   "first_seen": "2026-12-10",
   "seed": true,
   "last_seen": "2026-12-10",
-  "active": true
+  "active": true,
+  "lat": 47.511617,
+  "lon": -122.356308,
+  "geo_match": "10223 17TH AVE SW, SEATTLE, WA, 98146",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  },
  {
   "kind": "rent",
   "address": "10005 18th Ave SW",
   "zip": "98146",
-  "neighborhood": "White Center",
+  "neighborhood": "Outside Seattle city limits",
   "price": 3885,
   "beds": 4,
   "baths": 3.5,
@@ -4141,6 +5385,12 @@
   "first_seen": "2026-12-14",
   "seed": true,
   "last_seen": "2026-12-14",
-  "active": true
+  "active": true,
+  "lat": 47.513607,
+  "lon": -122.357446,
+  "geo_match": "10005 18TH AVE SW, SEATTLE, WA, 98146",
+  "geo": "census",
+  "district": "",
+  "in_city": false
  }
 ]
