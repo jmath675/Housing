@@ -147,7 +147,8 @@ def merge(listings, incoming, today):
                     cur[f] = rec[f]
             cur['last_seen'], cur['active'] = today_s, True
     for l in listings:
-        if l['last_seen'] != today_s:
+        # Only Redfin is re-read daily, so only Redfin listings can be shown to have gone away.
+        if l['last_seen'] != today_s and 'Redfin' in (l.get('source') or ''):
             age = (today - datetime.strptime(l['last_seen'], '%Y-%m-%d').date()).days
             l['active'] = age <= STALE_DAYS
     return added, updated, rejected

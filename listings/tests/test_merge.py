@@ -40,6 +40,10 @@ class T(unittest.TestCase):
         merge.merge(listings, [sale()], date(2026, 12, 16))
         merge.merge(listings, [sale(address='9 Other St')], date(2026, 12, 30))
         self.assertFalse(listings[0]['active']); self.assertTrue(listings[1]['active'])
+        z = [dict(rent(source='Zumper'), kind='rent')]
+        ls2 = []
+        merge.merge(ls2, z, date(2026, 12, 16)); merge.merge(ls2, [sale(address='9 Other St')], date(2026, 12, 30))
+        self.assertTrue(ls2[0]['active'])  # non-Redfin listings are not re-read, so never expire
 
     def test_weekly_skips_seed(self):
         ls = [dict(kind='sale', zip='98107', first_seen='2026-12-10', seed=True),

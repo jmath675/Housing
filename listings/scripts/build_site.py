@@ -37,9 +37,9 @@ def main(today=None):
         'weekly': wk['weeks'],
         'sale': [row(l) for l in act if l['kind'] == 'sale'],
         'rent': [row(l) for l in act if l['kind'] == 'rent'],
-        'about': ('Sources: Redfin for sale listings; Redfin, Zumper, Zillow and Craigslist for rentals. A daily job searches for new '
-                  'listings, checks each listing page for pets, parking and size, and adds any that meet the criteria. A listing is '
-                  '"new" for 7 days after it is first seen. Listings not seen for 10 days are hidden. Areas are grouped by ZIP code, '
+        'about': ('Sources: Redfin, plus Zumper, Zillow and Craigslist rentals from the first 14 Dec search. A daily job reads Redfin\'s '
+                  'searches (house, size, parking, and cats and dogs for rentals) and adds any new matches. A listing is '
+                  '"new" for 7 days after it is first seen. Redfin listings not seen for 10 days are hidden; the other rentals are not rechecked. Areas are grouped by ZIP code, '
                   'and ZIPs 98146, 98168 and 98178 include unincorporated King County (White Center, Riverton, Skyway). Confirm '
                   'details on the listing before touring or applying.'),
     }
