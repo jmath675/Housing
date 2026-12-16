@@ -13,9 +13,14 @@ separate from the buy-vs-rent analysis scripts.
    `data/listings.json` with a `first_seen` date, and rebuilds `data/weekly.json` (new listings per week per ZIP). Items that
    fail are logged in `data/rejected.json` with the reason. A run that finds fewer than 5 items is treated as a failure and
    changes nothing.
-4. **Build:** `scripts/build_site.py` writes `site/index.html`, the neighborhood map. Orange badges and "New" tags mark
+4. **Locate:** `scripts/locate.py` geocodes any listing without coordinates in one batch call to the free US Census
+   geocoder (no key), then names its official Seattle neighborhood from `data/seattle_boundaries.geojson`
+   (City of Seattle boundaries via seattleio/seattle-boundaries-data) and whether it is inside city limits. Addresses
+   the geocoder can't match sit at the ZIP centre with `geo: "zip"`. The `Locate listings` workflow runs the same step
+   whenever `listings.json` changes on a branch.
+5. **Build:** `scripts/build_site.py` writes `site/index.html`, the zoomable neighborhood map with a pin per listing. Orange badges and "New" tags mark
    listings first seen in the last 7 days, and a chart shows new listings per week.
-5. The workflow commits the changed files back to the repo.
+6. The workflow commits the changed files back to the repo.
 
 The 190 listings from 10-14 Dec 2026 are the baseline (`"seed": true`) and never count as new.
 A listing not seen for 10 days is hidden (`active: false`).
@@ -33,7 +38,11 @@ No API key is needed. If Redfin changes its pages or blocks GitHub's servers, th
 python -m unittest discover -s listings/tests -t listings/tests
 python listings/scripts/fetch.py
 python listings/scripts/merge.py --incoming path/to/incoming.json
+python listings/scripts/locate.py
 python listings/scripts/build_site.py
 ```
 
 Open `listings/site/index.html` in a browser.
+
+Zillow house rentals added on 16 Dec 2026 have `"unverified": true`: their search cards don't show pets or parking, so
+the map shows them as faded pins and the "Pets and parking confirmed" filter hides them.
