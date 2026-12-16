@@ -29,9 +29,10 @@ jobs:
       - name: Fetch listings from Redfin
         run: python listings/scripts/fetch.py
 
-      - name: Merge new listings and rebuild the map
+      - name: Merge new listings, place them on the map, rebuild the map
         run: |
           python listings/scripts/merge.py
+          python listings/scripts/locate.py
           python listings/scripts/build_site.py
 
       - name: Commit changes
