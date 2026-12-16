@@ -20,7 +20,11 @@ from areas import AREAS
 
 DATA = Path(__file__).resolve().parent.parent / 'data'
 CENSUS = 'https://geocoding.geo.census.gov/geocoder/locations/addressbatch'
-OUTSIDE = 'Outside Seattle city limits'
+OUTSIDE = 'Unincorporated King County'
+# Display names. The City atlas calls the Licton Springs area "North College Park"; outside the city the
+# King County layer has broad areas, so name them the way listings and locals do.
+ALIAS = {'North College Park': 'Licton Springs', 'White Center': 'White Center / North Highline',
+         'West Hill': 'Skyway (West Hill)'}
 
 
 # ---------- geocoding ----------
@@ -105,7 +109,7 @@ def _polys(geom):
 class Boundaries:
     def __init__(self, path=DATA / 'seattle_boundaries.geojson'):
         fc = json.loads(Path(path).read_text())
-        self.hoods, self.city = [], None
+        self.hoods, self.outside, self.city = [], [], None
         for f in fc['features']:
             polys = _polys(f['geometry'])
             xs = [p[0] for poly in polys for p in poly[0]]
@@ -113,6 +117,8 @@ class Boundaries:
             item = ((min(xs), min(ys), max(xs), max(ys)), polys, f['properties'])
             if f['properties']['name'] == '__city_limits__':
                 self.city = item
+            elif f['properties'].get('outside'):
+                self.outside.append(item)
             else:
                 self.hoods.append(item)
 
@@ -125,13 +131,17 @@ class Boundaries:
         return any(sum(_in_ring(x, y, ring) for ring in poly) % 2 == 1 for poly in polys)
 
     def locate(self, lat, lon):
-        """-> (neighborhood, district, in_city)"""
+        """-> (neighborhood, district, in_city). Outside the city, district is 'Outside Seattle'."""
+        name = lambda n: ALIAS.get(n, n)
         for item in self.hoods:
             if self._hit(item, lon, lat):
-                return item[2]['name'], item[2]['district'], True
+                return name(item[2]['name']), name(item[2]['district']), True
         if self.city and self._hit(self.city, lon, lat):
             return 'Seattle (unnamed area)', '', True
-        return OUTSIDE, '', False
+        for item in self.outside:
+            if self._hit(item, lon, lat):
+                return name(item[2]['name']), 'Outside Seattle', False
+        return OUTSIDE, 'Outside Seattle', False
 
 
 def assign(listings, b=None):

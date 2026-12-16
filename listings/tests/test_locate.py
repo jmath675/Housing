@@ -19,7 +19,8 @@ class T(unittest.TestCase):
         self.assertEqual(self.b.locate(47.6907, -122.3550)[:2], ('Greenwood', 'Greenwood'))     # Greenwood Ave N & N 85th
         self.assertEqual(self.b.locate(47.6687, -122.3842)[1], 'Ballard')
         self.assertEqual(self.b.locate(47.6815, -122.3283)[0], 'Green Lake')
-        self.assertEqual(self.b.locate(47.5003, -122.3560), (locate.OUTSIDE, '', False))        # White Center
+        self.assertEqual(self.b.locate(47.5115, -122.3555), ('White Center / North Highline', 'Outside Seattle', False))
+        self.assertEqual(self.b.locate(47.694338, -122.341958)[:2], ('Licton Springs', 'Northgate'))   # 9019 Stone Ave N
 
     def test_assign_skips_missing_points(self):
         ls = [{'lat': None}, {'lat': 47.6687, 'lon': -122.3842}]

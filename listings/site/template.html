@@ -78,6 +78,7 @@ text.hl{fill:var(--mut);font-size:11px;pointer-events:none;paint-order:stroke;st
  <label class="ck"><input type="checkbox" id="fB"> Basement</label>
  <label class="ck"><input type="checkbox" id="fC"> Seattle city only</label>
  <label class="ck"><input type="checkbox" id="fN"> New in last 7 days</label>
+ <label class="ck" id="fVl" hidden><input type="checkbox" id="fV"> Pets and parking confirmed</label>
 </div>
 <div class="grid">
  <div><div class="fig" id="fig"><svg id="map" role="img" aria-label="Zoomable map of Seattle neighborhoods with a pin for each listing"><g id="vp"></g><g id="pins"></g></svg>
@@ -112,7 +113,7 @@ const med=a=>{if(!a.length)return 0;a=[...a].sort((x,y)=>x-y);const m=a.length>>
 const PS={sale:[[0,'Any price'],[700000,'Up to $700K'],[900000,'Up to $900K'],[1100000,'Up to $1.1M'],[1500000,'Up to $1.5M'],[2500000,'Up to $2.5M']],rent:[[0,'Any rent'],[3000,'Up to $3,000'],[3500,'Up to $3,500'],[4000,'Up to $4,000'],[4500,'Up to $4,500'],[5500,'Up to $5,500']]};
 const col=()=>mode==='sale'?'var(--teal)':'var(--rent)';
 function fillPrice(){$('price').innerHTML=PS[mode].map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}
-function rows(){const mx=+$('price').value;return D[mode].filter(r=>(!mx||r.p<=mx)&&(!$('fG').checked||r.g)&&(!$('fB').checked||r.bs)&&(!$('fC').checked||r.ic)&&(!$('fN').checked||isNew(r)))}
+function rows(){const mx=+$('price').value;return D[mode].filter(r=>(!mx||r.p<=mx)&&(!$('fG').checked||r.g)&&(!$('fB').checked||r.bs)&&(!$('fC').checked||r.ic)&&(!$('fN').checked||isNew(r))&&(mode!=='rent'||!$('fV').checked||!r.vf))}
 /* ---- map ---- */
 function fit(b,pad=24){const k=Math.min((W-2*pad)/(b[2]-b[0]||1),(H-2*pad)/(b[3]-b[1]||1));V={k,x:W/2-k*(b[0]+b[2])/2,y:H/2-k*(b[1]+b[3])/2}}
 let K0=1;
@@ -137,13 +138,13 @@ function pins(){
  const vis=R.filter(r=>r.la!=null).map(r=>[r,...P(r)]).filter(([,x,y])=>x>-20&&y>-20&&x<W+20&&y<H+20);
  vis.sort((a,b)=>(a[0].nb===sel)-(b[0].nb===sel)||isNew(a[0])-isNew(b[0]));
  $('pins').innerHTML=vis.map(([r,x,y])=>{const i=D[mode].indexOf(r),dim=sel&&r.nb!==sel,nw=isNew(r);
-  return `<g class="pin${dim?' dim':''}" data-i="${i}" tabindex="${dim?-1:0}" role="button" aria-label="${esc(r.a)}, ${money(r.p)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad}" fill="${c}" fill-opacity=".85" stroke="${nw?'var(--ink)':'var(--bg)'}" stroke-width="${nw?2.5:1.5}" ${r.ap?'stroke-dasharray="3 2"':''}/></g>`}).join('');
+  return `<g class="pin${dim?' dim':''}" data-i="${i}" tabindex="${dim?-1:0}" role="button" aria-label="${esc(r.a)}, ${money(r.p)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad}" fill="${c}" fill-opacity="${r.vf?.3:.85}" stroke="${nw?'var(--ink)':'var(--bg)'}" stroke-width="${nw?2.5:1.5}" ${r.ap?'stroke-dasharray="3 2"':''}/></g>`}).join('');
  $('pins').querySelectorAll('g.pin').forEach(g=>{const f=e=>{e.stopPropagation();if(moved)return;popup(D[mode][+g.dataset.i])};g.addEventListener('click',f);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f(e)}}});
  if(cur)placePop();
 }
 let cur=null;
 function popup(r){cur=r;const p=$('pop');
- p.innerHTML=`<button class="x" aria-label="Close">&times;</button><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.a)}</a>${isNew(r)?' <span class="tag n">New</span>':''}<br>${money(r.p)}${mode==='rent'?'/mo':''} · ${r.b} bd · ${r.ba||'?'} ba · ${(+r.sf).toLocaleString('en-US')} sq ft<br><span class="note">${esc(r.nb)}${r.ds&&r.ds!==r.nb?', '+esc(r.ds):''}${r.ap?' · approximate location':''}</span>${mode==='rent'&&(r.pet||r.pk)?`<br><span class="note">${esc(r.pet)}${r.pet&&r.pk?' · ':''}${esc(r.pk)}</span>`:''}`;
+ p.innerHTML=`<button class="x" aria-label="Close">&times;</button><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.a)}</a>${isNew(r)?' <span class="tag n">New</span>':''}<br>${money(r.p)}${mode==='rent'?'/mo':''} · ${r.b} bd · ${r.ba||'?'} ba · ${(+r.sf).toLocaleString('en-US')} sq ft<br><span class="note">${esc(r.nb)}${r.ds&&r.ds!==r.nb?', '+esc(r.ds):''}${r.ap?' · approximate location':''}</span>${r.vf?'<br><span class="note">Pets and parking not confirmed: check the listing</span>':''}${mode==='rent'&&(r.pet||r.pk)?`<br><span class="note">${esc(r.pet)}${r.pet&&r.pk?' · ':''}${esc(r.pk)}</span>`:''}`;
  p.hidden=false;p.querySelector('.x').onclick=()=>{p.hidden=true;cur=null};placePop()}
 function placePop(){const p=$('pop'),[x,y]=pr(cur.lo,cur.la),sx=V.x+V.k*x,sy=V.y+V.k*y;
  if(sx<0||sy<0||sx>W||sy>H){p.hidden=true;return}p.hidden=false;
@@ -162,7 +163,7 @@ function zoomTo(n){const ss=SH.filter(s=>s.n===n);if(!ss.length)return;const b=[
  const pad=(b[2]-b[0]+b[3]-b[1])*.35;fit([b[0]-pad,b[1]-pad,b[2]+pad,b[3]+pad]);view()}
 function shade(){$('vp').querySelectorAll('path.h').forEach(p=>p.classList.toggle('on',SH[+p.dataset.i].n===sel))}
 function legend(){const c=col(),s=(st,da)=>`<svg width="16" height="16"><circle cx="8" cy="8" r="6" fill="${c}" fill-opacity=".85" stroke="${st}" stroke-width="${st==='var(--ink)'?2.5:1.5}" ${da?'stroke-dasharray="3 2"':''}/></svg>`;
- $('lg').innerHTML=`<span>${s('var(--bg)')}${mode==='sale'?'For sale':'For rent'}</span><span>${s('var(--ink)')}New in last 7 days</span><span>${s('var(--mut)',1)}Approximate location</span>`}
+ $('lg').innerHTML=`<span>${s('var(--bg)')}${mode==='sale'?'For sale':'For rent'}</span><span>${s('var(--ink)')}New in last 7 days</span><span>${s('var(--mut)',1)}Approximate location</span>${mode==='rent'?`<span><svg width="16" height="16"><circle cx="8" cy="8" r="6" fill="${c}" fill-opacity=".3" stroke="var(--bg)" stroke-width="1.5"/></svg>Pets or parking not confirmed</span>`:''}`}
 /* ---- list, chart, table ---- */
 function areas(){
  const R=rows(),by={};for(const r of R)(by[r.nb]=by[r.nb]||[]).push(r);
@@ -170,7 +171,7 @@ function areas(){
  const mx=Math.max(1,...ents.map(e=>e[1].length));
  const chip=k=>k?`<span class="chip">+${k} new</span>`:'';
  $('areas').innerHTML=`<button class="ar" aria-pressed="${sel===null}" data-z=""><span><span class="n">All neighborhoods</span>${chip(R.filter(isNew).length)}</span><span class="m">median</span><span class="c">${R.length}</span></button>`+
- ents.map(([n,a])=>`<button class="ar" aria-pressed="${sel===n}" data-z="${esc(n)}"><span><span class="n">${esc(n)}</span> <span class="z">${a[0].ds&&a[0].ds!==n?esc(a[0].ds):''}${a[0].ic?'':'not in Seattle'}</span>${chip(a.filter(isNew).length)}<div class="bar" style="width:${a.length/mx*100}%;background:${col()}"></div></span><span class="m">${money(med(a.map(r=>r.p)))}</span><span class="c">${a.length}</span></button>`).join('');
+ ents.map(([n,a])=>`<button class="ar" aria-pressed="${sel===n}" data-z="${esc(n)}"><span><span class="n">${esc(n)}</span> <span class="z">${a[0].ds&&a[0].ds!==n?esc(a[0].ds):''}</span>${chip(a.filter(isNew).length)}<div class="bar" style="width:${a.length/mx*100}%;background:${col()}"></div></span><span class="m">${money(med(a.map(r=>r.p)))}</span><span class="c">${a.length}</span></button>`).join('');
  $('areas').querySelectorAll('.ar').forEach(b=>b.onclick=()=>pick(b.dataset.z||null,true));
 }
 function table(){
@@ -180,8 +181,9 @@ function table(){
  const th=mode==='sale'?['Address','Neighborhood','Price','Beds','Baths','Sq ft','Features','Notes']:['Address','Neighborhood','Rent','Beds','Baths','Sq ft','Features','Pets','Parking','Available'];
  $('tbl').tHead.innerHTML='<tr>'+th.map((t,i)=>`<th class="${i>1&&i<6?'num':''}">${t}</th>`).join('')+'</tr>';
  const tag=(on,t)=>`<span class="tag ${on?'y':''}">${on?'':'No '}${t}</span>`;
+ const uv=r=>r.vf?' <span class="tag">Unconfirmed</span>':'';
  const nb=r=>`${esc(r.nb)}${r.ap?' <span class="note">(approx.)</span>':''}`;
- const body=R.slice(0,shown).map(r=>{const a=`<td><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.a)}</a>${isNew(r)?' <span class="tag n">New</span>':''}</td><td>${nb(r)}</td><td class="num">${money(r.p)}</td><td class="num">${r.b}</td><td class="num">${r.ba}</td><td class="num">${(+r.sf).toLocaleString('en-US')}</td><td>${tag(r.g,'garage')}${tag(r.bs,'basement')}</td>`;
+ const body=R.slice(0,shown).map(r=>{const a=`<td><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.a)}</a>${isNew(r)?' <span class="tag n">New</span>':''}${uv(r)}</td><td>${nb(r)}</td><td class="num">${money(r.p)}</td><td class="num">${r.b}</td><td class="num">${r.ba}</td><td class="num">${(+r.sf).toLocaleString('en-US')}</td><td>${tag(r.g,'garage')}${tag(r.bs,'basement')}</td>`;
   return mode==='sale'?`<tr>${a}<td class="note">${esc(r.n)}</td></tr>`:`<tr>${a}<td>${esc(r.pet)}</td><td>${esc(r.pk)}${r.n?`<div class="note">${esc(r.n)}</div>`:''}</td><td>${esc(r.av)}</td></tr>`}).join('');
  $('tbl').tBodies[0].innerHTML=body||`<tr><td colspan="${th.length}" class="empty">No listings match these filters.</td></tr>`;
  $('more').hidden=R.length<=shown;$('more').textContent=`Show ${Math.min(60,R.length-shown)} more of ${R.length-shown}`;
@@ -195,13 +197,13 @@ function weekly(){
 }
 function render(){pins();shade();legend();areas();weekly();table()}
 function pick(n,zoom){sel=(n===sel)?null:n;shown=60;render();if(zoom){sel?zoomTo(sel):(fit(ALL),view())}if(window.innerWidth<820&&sel&&zoom)$('lh').scrollIntoView({behavior:'smooth',block:'start'})}
-function setMode(m){mode=m;$('mS').setAttribute('aria-pressed',m==='sale');$('mR').setAttribute('aria-pressed',m==='rent');fillPrice();sel=null;shown=60;cur=null;$('pop').hidden=true;render();try{localStorage.setItem('sh-mode',m)}catch(e){}}
+function setMode(m){mode=m;$('mS').setAttribute('aria-pressed',m==='sale');$('mR').setAttribute('aria-pressed',m==='rent');$('fVl').hidden=m!=='rent';fillPrice();sel=null;shown=60;cur=null;$('pop').hidden=true;render();try{localStorage.setItem('sh-mode',m)}catch(e){}}
 $('mS').onclick=()=>setMode('sale');$('mR').onclick=()=>setMode('rent');
-for(const id of ['price','fG','fB','fC','fN'])$(id).onchange=()=>{shown=60;if(sel&&!rows().some(r=>r.nb===sel))sel=null;render()};
+for(const id of ['price','fG','fB','fC','fN','fV'])$(id).onchange=()=>{shown=60;if(sel&&!rows().some(r=>r.nb===sel))sel=null;render()};
 $('more').onclick=()=>{shown+=60;table()};
 let rw=0;new ResizeObserver(()=>{const w=$('map').clientWidth;if(w&&w!==rw){rw=w;base()}}).observe($('map'));
 let m0='sale';try{m0=localStorage.getItem('sh-mode')||'sale'}catch(e){}
-$('lede').textContent=`Houses under $850K for sale and under $4,000/mo for rent, with 2+ bedrooms, 1,000+ sq ft and off-street parking. Rentals allow cats and dogs. Updated daily; last run ${ASOF.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}. Outlined pins are new in the last 7 days.`;
+$('lede').textContent=`Houses under $850K for sale and under $4,000/mo for rent, with 2+ bedrooms, 1,000+ sq ft and off-street parking. Confirmed rentals allow cats and dogs; faded pins are Zillow rentals still to check. Updated daily; last run ${ASOF.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}. Outlined pins are new in the last 7 days.`;
 $('about').textContent=D.about;
 setMode(m0==='rent'?'rent':'sale');
 }

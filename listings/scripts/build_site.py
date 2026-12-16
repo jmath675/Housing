@@ -7,6 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from areas import AREAS
+import locate
 
 ROOT = Path(__file__).resolve().parent.parent
 TOL = 0.00018   # ~15-20 m: plenty for a city map, keeps the page small
@@ -41,7 +42,10 @@ def shapes():
         g = f['geometry']
         polys = [g['coordinates']] if g['type'] == 'Polygon' else g['coordinates']
         rings = [[[round(x, 4), round(y, 4)] for x, y in _simplify(r)] for poly in polys for r in poly]
-        out.append({'n': f['properties']['name'], 'd': f['properties'].get('district', ''), 'r': rings})
+        if f['properties'].get('outside'):
+            continue        # outside-city areas are drawn as plain land via seattle_context.geojson
+        n = f['properties']['name']
+        out.append({'n': locate.ALIAS.get(n, n), 'd': locate.ALIAS.get(f['properties'].get('district', ''), f['properties'].get('district', '')), 'r': rings})
     return out
 
 
